@@ -1,0 +1,7 @@
+{
+  "name": "E-com Purchase & Cashflow Manager",
+  "description": "Ứng dụng quản lý dòng tiền mua hàng và tồn kho dành cho chủ doanh nghiệp TMĐT ngành may mặc. Hỗ trợ theo dõi chi tiết sản phẩm, biến thể (màu sắc/kích thước), vị trí kho và phân tích dòng tiền thông minh bằng AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
